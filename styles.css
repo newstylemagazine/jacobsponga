@@ -32,7 +32,7 @@ header h1 a:hover { color: #888; }
 main.container { padding-top: 28px; padding-bottom: 60px; }
 
 /* Homepage intro */
-.intro p { font-size: 1.05em; line-height: 1.5; }
+.intro p { font-size: 1.05em; line-height: 1.2; }
 .intro a, .list-intro a { text-decoration: underline; }
 .intro a:hover { color: #888; }
 
@@ -47,8 +47,9 @@ body.writing-page .container { max-width: 760px; }
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 22px;
+    gap: 1.2em;
     text-align: left;
+    line-height: 1.2;
 }
 
 .post-link { display: block; color: inherit; }

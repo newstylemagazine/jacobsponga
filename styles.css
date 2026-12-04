@@ -41,7 +41,6 @@ main.container { padding-top: 28px; padding-bottom: 60px; }
 
 /* Writing list: title with date underneath, left-aligned */
 body.writing-page .container { max-width: 760px; }
-@media (min-width: 769px) { .post-meta h3 { white-space: nowrap; } }
 
 .post-constellation {
     display: flex;

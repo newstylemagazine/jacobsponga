@@ -26,7 +26,6 @@ header h1 a {
 }
 
 header h1 a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
-header h1 a:hover { color: #888; }
 
 /* Main */
 main.container { padding-top: 28px; padding-bottom: 60px; }
@@ -34,7 +33,6 @@ main.container { padding-top: 28px; padding-bottom: 60px; }
 /* Homepage intro */
 .intro p { font-size: 1.05em; line-height: 1.2; }
 .intro a, .list-intro a { text-decoration: underline; }
-.intro a:hover { color: #888; }
 
 /* List pages */
 .page-heading { font-size: 1.05em; font-weight: normal; font-style: italic; margin-bottom: 22px; }
@@ -61,8 +59,7 @@ body.writing-page .container { max-width: 760px; }
     margin: 0;
 }
 
-.post-card:hover .post-meta,
-.post-card:focus-within .post-meta { color: #888; }
+.post-meta h3 a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* Article page */
 p.story-title { font-style: italic; font-size: 1.05em; text-align: center; margin-bottom: 5px; }
@@ -88,11 +85,10 @@ p.story-author { font-size: 1.05em; text-align: center; }
     padding-top: 20px;
     border-top: 1px solid #ccc;
 }
-.back-link a:hover { color: #888; }
 
 /* Footer */
 footer.container { padding-bottom: 40px; font-size: 1.05em; }
-footer a:hover { color: #888; }
+footer a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* Mobile */
 @media (max-width: 768px), (hover: none) and (pointer: coarse) {

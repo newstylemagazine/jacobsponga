@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How many states of affairs are there? - Jacob Sponga</title>
+    <link rel="stylesheet" href="../styles.css?v=15">
+    <script>
+        window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+    <header class="container">
+        <h1><a href="../index.html">Jacob Sponga</a></h1>
+    </header>
+
+    <main class="container">
+        <p class="story-title">How many states of affairs are there?</p>
+
+        <div class="story-spacer"></div>
+
+        <div class="story-body">
+            <p>I have been struggling with 4.27 of the <i>Tractatus</i>. I don’t really buy it. Wittgenstein says that “With regard to the existence and non-existence of <i>n</i> states of affairs, there are</p>
+
+            <div class="math-block">
+            \[K_{n} = \sum_{k = 0}^{n}\binom{n}{k}\]
+            </div>
+
+            <p>possibilities.” I like using “states of affairs” for <i>Sachverhalten</i> because doing so keeps with the Pears translation, which is the one I usually use.</p>
+
+            <p>A few weeks ago – probably more than that – I started thinking about how you might express the number of states of affairs. I didn’t feel content with what I felt was one of the implications of stating that the number of possibilities of the existence or non-existence of <i>n</i> states of affairs is 2<sup><i>n</i></sup>. I should mention that my primitive understanding of both the fact that \(K_{n} = \sum_{k = 0}^{n}\binom{n}{k} = 2^{n}\) and combinatorics writ large is thanks to <a href="https://doi.org/10.1007/978-3-030-86062-2_19" target="_blank" rel="noopener">this paper</a> by Tabea Rohr and the chapter on counting in the <a href="https://richardhammack.github.io/BookOfProof/" target="_blank" rel="noopener"><i>Book of Proof</i></a> by Richard Hammack.</p>
+
+            <p>Let’s say there are 5 states of affairs:</p>
+
+            <div class="math-block">
+            \[\begin{aligned}
+            2^{5} &= \frac{5!}{0!(5 - 0)!} + \frac{5!}{1!(5 - 1)!} + \frac{5!}{2!(5 - 2)!} \\
+            &\quad + \frac{5!}{3!(5 - 3)!} + \frac{5!}{4!(5 - 4)!} + \frac{5!}{5!(5 - 5)!} = 32
+            \end{aligned}\]
+            </div>
+
+            <p>So, there are 32 possibilities of existence or non-existence of 5 states of affairs.</p>
+
+            <p>Across five situations, if you will.</p>
+
+            <p>Either the situations obtain or they do not.</p>
+
+            <p>OK.</p>
+
+            <p>I am curious, though, about those states of affairs.</p>
+
+            <p>I am inclined to think of a state of affairs as succeeded by a set of possible states of affairs.</p>
+
+            <p><i>A</i> = {<i>a, b, c</i>} could be one. And let’s call the universe of all sets of states of affairs <i>S</i>.</p>
+
+            <p>Let’s say that, out of <i>A</i>, <i>a</i> obtains. Because it is a certain state of affairs and it entails the obtaining and non-obtaining of things, it is tempting to think of it as a set itself, but I don’t think that’s necessary. We don’t need to worry about the things in a given state of affairs – the combination of things it entails – because it’s enough for <i>a</i> simply to instantiate <i>that</i> there is such a state of affairs.</p>
+
+            <p>I know I am being very loose with Wittgenstein’s epistemology, here.</p>
+
+            <p>Alright, <i>a</i> obtained, so now it’s time for another state of affairs to obtain. Is it time for <i>b</i> or <i>c</i> to obtain?</p>
+
+            <p>I don’t think so.</p>
+
+            <p>Let’s say you’re hanging out with three friends (a state of affairs) and things are messy. There are three states of affairs that could obtain. One, you could kiss your friend Jane. Two, Jane could kiss your friend John. Three, Jane could tell John that she is in love with him in a sort of awkward, pre-kiss kind of way. Of these three possible states of affairs, the first one obtains: you kiss your friend Jane. Obviously, neither of the other two states will now obtain. They are lost forever. Even if Jane kisses your friend John after you’ve kissed her – retaliatory measure – and then tells him she’s deeply in love with him and what the hell are you doing, those aren’t really the same states of affairs. In fact, I would argue that even if they appeared to play out exactly the same somehow, they would still be novel because the things that comprise them are at least temporally different from the things that comprised the earlier possible states of affairs.</p>
+        </div>
+    </main>
+
+    <footer class="container">
+        <p><a href="mailto:jacob.sponga@mail.mcgill.ca">jacob.sponga@mail.mcgill.ca</a></p>
+    </footer>
+</body>
+</html>

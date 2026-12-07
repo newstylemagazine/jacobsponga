@@ -63,12 +63,12 @@ body.writing-page .container { max-width: 760px; }
 .post-meta h3 a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* Article page */
-p.story-title { font-size: 1.05em; text-align: center; margin-bottom: 5px; }
+p.story-title { font-size: 1.05em; text-align: left; margin-bottom: 5px; }
 p.story-author { font-size: 1.05em; text-align: center; }
 .story-spacer { height: 3em; }
 .story-body { font-size: 1.05em; line-height: 1.2; }
 .story-body a { text-decoration: underline; text-underline-offset: 2px; }
-.story-body p { margin-bottom: 0.5em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.story-body p { margin-bottom: 0.5em; text-align: left; }
 .story-image { margin: 0 auto 3em; width: 75%; }
 .story-image img { width: 100%; display: block; }
 

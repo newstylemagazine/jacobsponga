@@ -102,3 +102,5 @@ footer a { text-decoration: underline; text-underline-offset: 2px; }
     .story-spacer { height: 2em; }
     .story-image { width: 100%; }
 }
+
+.sc { font-variant: small-caps; }
